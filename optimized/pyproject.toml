@@ -13,7 +13,7 @@ requires-python = ">=3.10,<3.14"
 dependencies = [
   "vllm==0.19.1",
   "torch==2.10.0",
-  "transformers==5.5.4",
+  "transformers==5.10.1",
   "huggingface-hub>=0.34",
   "safetensors>=0.6",
   "numpy>=1.24",
